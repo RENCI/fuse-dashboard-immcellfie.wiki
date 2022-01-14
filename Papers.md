@@ -1,6 +1,7 @@
 1. Thiele I, Palsson BØ. **A protocol for generating a high-quality genome-scale metabolic reconstruction**. _Nat Protoc_. 5:93–121. 2010. 
 
 doi: [10.1016/j.crmeth.2021.100040](https://doi.org/10.1016/j.crmeth.2021.100040)
+
 2. Norsigian CJ, Fang X, Seif Y, Monk JM, Palsson BØ. **A workflow for generating multi-strain genome-scale metabolic models of prokaryotes**. _Nat Protoc_. 15:1–14. 2020. 
 doi: [10.1016/j.crmeth.2021.100040](https://doi.org/10.1016/j.crmeth.2021.100040)
 3. Price ND, Reed JL, Palsson BØ. **Genome-scale models of microbial cells: evaluating the consequences of constraints**. _Nat Rev Microbiol_. 2:886–897. 2004. 
